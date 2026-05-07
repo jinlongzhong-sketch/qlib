@@ -1,0 +1,4 @@
+{"time": 1778054137.709884, "kind": "heuristic", "prompt": "Generate an initial interpretable alpha.", "response": "Diff(Ma(volume, 20), 3) / Ma(volume, 60)"}
+{"time": 1778054138.578905, "kind": "heuristic", "prompt": "Refine formula `Diff(Ma(volume, 20), 3) / Ma(volume, 60)` for diversity. Examples: []. Context length: 1.", "response": "Autocorr(volume, 30, 5) * Zscore(Pct(vwap, 20), 20)"}
+{"time": 1778054139.75761, "kind": "heuristic", "prompt": "Refine formula `Autocorr(volume, 30, 5) * Zscore(Pct(vwap, 20), 20)` for stability. Examples: []. Context length: 1.", "response": "Ma(Pct(close, 20) * Pct(volume, 20), 15) + Skew(close - vwap, 30)"}
+{"time": 1778054140.703205, "kind": "heuristic", "prompt": "Refine formula `Ma(Pct(close, 20) * Pct(volume, 20), 15) + Skew(close - vwap, 30)` for overfitting_risk. Examples: []. Context length: 1.", "response": "Zscore(Ma(close - vwap, 20), 30)"}

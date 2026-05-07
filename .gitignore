@@ -40,6 +40,9 @@ test-output.xml
 # special software
 mlruns/
 
+# local qlib dataset (large, do not commit)
+data/
+
 tags
 
 .pytest_cache/
